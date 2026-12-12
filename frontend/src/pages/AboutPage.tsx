@@ -14,10 +14,10 @@ export function AboutPage() {
     <div className="max-w-4xl space-y-5">
       <section className="border border-border rounded-lg bg-surface p-6 space-y-2">
         <h2 className="text-lg font-semibold text-text-primary">
-          SignBridge AI — Real-Time Indian Sign Language Translator
+          SIGNBRIDGE — Real-Time Indian Sign Language Translator
         </h2>
         <p className="text-sm text-text-secondary leading-relaxed">
-          SignBridge AI is a full-stack accessibility engineering platform built to support two-way
+          SIGNBRIDGE is a full-stack accessibility engineering platform built to support two-way
           communication between Indian Sign Language (ISL) users and non-signers through real-time
           landmark tracking, modular static and temporal ML pipelines, speech synthesis, voice
           recognition, and verified ISL educational resources.

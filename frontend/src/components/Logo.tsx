@@ -10,7 +10,7 @@ export function Logo({ to = '/', compact = false }: LogoProps) {
     <Link
       to={to}
       className="inline-flex items-center gap-2.5 text-text-primary hover:opacity-90 transition-opacity"
-      aria-label="SignBridge AI Home"
+      aria-label="SIGNBRIDGE Home"
     >
       <svg
         width="30"
@@ -56,7 +56,7 @@ export function Logo({ to = '/', compact = false }: LogoProps) {
       </svg>
       {!compact && (
         <span className="font-semibold tracking-tight text-base text-text-primary">
-          SignBridge <span className="text-accent">AI</span>
+          SIGN<span className="text-accent">BRIDGE</span>
         </span>
       )}
     </Link>

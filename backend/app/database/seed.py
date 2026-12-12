@@ -117,7 +117,7 @@ def seed_database(db: Session) -> None:
             sign_id=sign.id,
             asset_type="none",
             asset_path=None,
-            source="SignBridge AI ISL Registry",
+            source="SIGNBRIDGE ISL Registry",
             license="Pending verified ISL dataset asset",
             verification_status="unavailable",
             notes=(

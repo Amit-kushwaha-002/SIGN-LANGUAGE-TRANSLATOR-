@@ -1,12 +1,12 @@
 <#
 .SYNOPSIS
-    Setup SignBridge AI local development environment on Windows PowerShell.
+    Setup SIGNBRIDGE local development environment on Windows PowerShell.
 #>
 $ErrorActionPreference = "Stop"
 $RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 Set-Location $RepoRoot
 
-Write-Host "== SignBridge AI Setup ==" -ForegroundColor Cyan
+Write-Host "== SIGNBRIDGE Setup ==" -ForegroundColor Cyan
 
 # Locate Python 3.10 or 3.11
 $PythonExe = $null

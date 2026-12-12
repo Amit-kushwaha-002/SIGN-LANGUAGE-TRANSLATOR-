@@ -139,7 +139,7 @@ export function SettingsPage() {
           <h2 className="text-sm font-semibold text-text-primary">Speech Synthesis Settings</h2>
           <button
             type="button"
-            onClick={() => speech.speak('SignBridge AI speech synthesis is active.')}
+            onClick={() => speech.speak('SIGNBRIDGE speech synthesis is active.')}
             disabled={!speech.isSupported}
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-border text-xs font-medium hover:bg-surface-subtle disabled:opacity-40"
           >

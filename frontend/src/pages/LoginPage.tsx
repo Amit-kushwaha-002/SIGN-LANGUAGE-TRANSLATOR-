@@ -35,7 +35,7 @@ export function LoginPage() {
       <div className="w-full max-w-md border border-border rounded-lg bg-surface p-6 space-y-5">
         <div className="space-y-1.5">
           <Logo to="/" />
-          <h1 className="text-xl font-semibold text-text-primary pt-2">Sign in to SignBridge AI</h1>
+          <h1 className="text-xl font-semibold text-text-primary pt-2">Sign in to SIGNBRIDGE</h1>
           <p className="text-xs text-text-secondary">
             Access your saved translation history, learning progress, and accessibility settings.
           </p>

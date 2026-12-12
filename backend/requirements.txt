@@ -1,4 +1,4 @@
-# SignBridge AI Backend Dependencies (verified compatible with Python 3.10)
+# SIGNBRIDGE Backend Dependencies (verified compatible with Python 3.10)
 fastapi==0.136.1
 uvicorn[standard]==0.46.0
 pydantic==2.13.3

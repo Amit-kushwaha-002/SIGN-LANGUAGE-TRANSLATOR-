@@ -60,7 +60,7 @@ def evaluate_dynamic(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Evaluate trained SignBridge AI models.")
+    parser = argparse.ArgumentParser(description="Evaluate trained SIGNBRIDGE models.")
     parser.add_argument("--type", choices=["static", "dynamic"], required=True)
     parser.add_argument("--model-path", type=Path, required=True)
     parser.add_argument("--metadata-path", type=Path, default=Path("models/isl_dynamic_metadata.json"))

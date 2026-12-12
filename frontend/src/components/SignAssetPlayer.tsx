@@ -151,7 +151,7 @@ export function SignAssetPlayer({ steps, note }: SignAssetPlayerProps) {
               </p>
               <div className="pt-1 text-[11px] text-text-secondary">
                 Match type: <span className="font-mono">{activeStep.match_type}</span> · Source:{' '}
-                {activeStep.source || 'SignBridge AI ISL Registry'}
+                {activeStep.source || 'SIGNBRIDGE ISL Registry'}
               </div>
             </div>
           )}

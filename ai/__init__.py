@@ -1,1 +1,1 @@
-"""SignBridge AI machine learning package."""
+"""SIGNBRIDGE machine learning package."""

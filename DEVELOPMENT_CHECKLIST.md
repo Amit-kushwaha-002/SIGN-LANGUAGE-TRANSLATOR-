@@ -1,4 +1,4 @@
-# SignBridge AI — Development Checklist
+# SIGNBRIDGE — Development Checklist
 
 - [x] Phase 1: Inspect environment and initialize repository
 - [x] Phase 2: Build complete frontend design system and application pages (all 12 routes)

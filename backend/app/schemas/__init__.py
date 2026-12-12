@@ -1,1 +1,1 @@
-"""Pydantic schemas for SignBridge AI API."""
+"""Pydantic schemas for SIGNBRIDGE API."""

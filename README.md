@@ -1,8 +1,8 @@
-# SignBridge AI — Real-Time Indian Sign Language Translator
+# SIGNBRIDGE — Real-Time Indian Sign Language Translator
 
 **Breaking Barriers, Connecting People.**
 
-SignBridge AI is a full-stack, accessibility-first web application for two-way communication between Indian Sign Language (ISL) users and non-signers. It combines browser-side MediaPipe Hand Landmarker tracking, a modular FastAPI backend, Scikit-learn static gesture classification, TensorFlow/Keras LSTM/GRU temporal gesture recognition, Web Speech synthesis/recognition, and a structured ISL dictionary and learning module.
+SIGNBRIDGE is a full-stack, accessibility-first web application for two-way communication between Indian Sign Language (ISL) users and non-signers. It combines browser-side MediaPipe Hand Landmarker tracking, a modular FastAPI backend, Scikit-learn static gesture classification, TensorFlow/Keras LSTM/GRU temporal gesture recognition, Web Speech synthesis/recognition, and a structured ISL dictionary and learning module.
 
 ---
 
@@ -28,7 +28,7 @@ SignBridge AI is a full-stack, accessibility-first web application for two-way c
 Deaf and hard-of-hearing individuals who use Indian Sign Language (ISL) face daily communication barriers in clinics, classrooms, workplaces, and public services where non-signers do not understand ISL. Furthermore, many student prototypes conflate American Sign Language (ASL) with ISL, use server-side `cv2.VideoCapture` that fails for remote browser users, or fabricate fake predictions when no trained model exists.
 
 ### Proposed Solution
-SignBridge AI solves this with an honest, production-oriented engineering architecture:
+SIGNBRIDGE solves this with an honest, production-oriented engineering architecture:
 - **Browser-side Hand Tracking**: Uses Browser `MediaDevices.getUserMedia` + `@mediapipe/tasks-vision` `HandLandmarker` (with local WASM & `.task` assets) to extract 21 3D landmarks per hand (up to 2 hands) plus Left/Right handedness.
 - **ISL-Specific Pipelines**: Separates static ISL fingerspelling/numeral recognition (`RandomForest` / `SVM` on 128-dim handedness-aware normalized features) from dynamic isolated-word recognition (`LSTM` / `GRU` over 30–60 frame sequences).
 - **Honest Availability Reporting**: When no trained ISL model or verified video asset is present, the app explicitly reports real availability status instead of faking predictions or substituting ASL media.
@@ -276,7 +276,7 @@ npm run dev
 
 ## Dataset Collection, Model Training & Evaluation
 
-SignBridge AI does **not** ship synthetic or ASL-substituted weights as ISL models. Collect consenting Indian Sign Language samples and train models locally:
+SIGNBRIDGE does **not** ship synthetic or ASL-substituted weights as ISL models. Collect consenting Indian Sign Language samples and train models locally:
 
 ### 1. Collect Static Landmarks (Alphabets A–Z, Numbers 0–9)
 

@@ -25,7 +25,7 @@ beforeEach(() => {
   );
 });
 
-describe('SignBridge AI Frontend Core', () => {
+describe('SIGNBRIDGE Frontend Core', () => {
   it('renders landing page headline and navigation CTAs', () => {
     render(
       <ThemeSettingsProvider>
@@ -82,7 +82,7 @@ describe('SignBridge AI Frontend Core', () => {
                     asset_type: 'none',
                     asset_path: null,
                     verification_status: 'unavailable',
-                    source: 'SignBridge AI',
+                    source: 'SIGNBRIDGE',
                     license: '',
                     notes: 'No verified video bundled yet.',
                   },
@@ -127,7 +127,7 @@ describe('SignBridge AI Frontend Core', () => {
       </ThemeSettingsProvider>,
     );
 
-    expect(screen.getByText('Sign in to SignBridge AI')).toBeInTheDocument();
+    expect(screen.getByText('Sign in to SIGNBRIDGE')).toBeInTheDocument();
     expect(screen.getByText('Continue in Guest Mode')).toBeInTheDocument();
   });
 });

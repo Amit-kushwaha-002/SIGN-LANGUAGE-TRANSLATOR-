@@ -60,7 +60,7 @@ export function VoiceToSignPage() {
         <span>
           Voice recognition uses your browser&apos;s built-in Web Speech API. Depending on your
           browser vendor, audio recognition may be processed by the browser provider&apos;s remote
-          speech service. SignBridge AI does not store raw microphone recordings.
+          speech service. SIGNBRIDGE does not store raw microphone recordings.
         </span>
       </div>
 

@@ -122,7 +122,7 @@ def validate_dynamic_dataset(dataset_dir: Path, sequence_length: int = 30) -> di
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Validate SignBridge AI datasets.")
+    parser = argparse.ArgumentParser(description="Validate SIGNBRIDGE datasets.")
     parser.add_argument("--type", choices=["static", "dynamic"], required=True)
     parser.add_argument("--data-dir", type=Path, required=True)
     parser.add_argument("--sequence-length", type=int, default=30)

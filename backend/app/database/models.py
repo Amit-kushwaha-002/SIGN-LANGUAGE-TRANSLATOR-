@@ -1,4 +1,4 @@
-"""Relational ORM models for SignBridge AI."""
+"""Relational ORM models for SIGNBRIDGE."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""FastAPI application entrypoint for SignBridge AI."""
+"""FastAPI application entrypoint for SIGNBRIDGE."""
 
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ async def lifespan(_app: FastAPI):
     """Initialize SQLite tables, seed ISL reference catalog, and load trained models."""
     cfg = get_settings()
     logger = configure_logging(cfg.debug)
-    logger.info("Starting SignBridge AI backend (%s)", cfg.app_env)
+    logger.info("Starting SIGNBRIDGE backend (%s)", cfg.app_env)
     if cfg.using_ephemeral_secret:
         logger.warning(
             "SECRET_KEY is not set; using an ephemeral development secret for this process."
@@ -39,13 +39,13 @@ async def lifespan(_app: FastAPI):
         model_manager.sync_database_metadata(db)
 
     yield
-    logger.info("Shutting down SignBridge AI backend.")
+    logger.info("Shutting down SIGNBRIDGE backend.")
 
 
 def create_app() -> FastAPI:
     cfg = get_settings()
     app = FastAPI(
-        title="SignBridge AI API",
+        title="SIGNBRIDGE API",
         description="Real-Time Indian Sign Language Translator API — Breaking Barriers, Connecting People.",
         version="1.0.0",
         lifespan=lifespan,

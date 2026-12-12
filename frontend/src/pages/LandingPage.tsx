@@ -23,7 +23,7 @@ import { useThemeSettings } from '../context/ThemeSettingsContext';
 const FAQS = [
   {
     q: 'Is Indian Sign Language (ISL) the same as ASL?',
-    a: 'No. ISL has distinct grammar, vocabulary, and two-handed alphabet fingerspelling configurations. SignBridge AI explicitly separates ISL pipelines and never substitutes ASL datasets or media as ISL.',
+    a: 'No. ISL has distinct grammar, vocabulary, and two-handed alphabet fingerspelling configurations. SIGNBRIDGE explicitly separates ISL pipelines and never substitutes ASL datasets or media as ISL.',
   },
   {
     q: 'Does the camera feed get recorded or uploaded to a server?',
@@ -34,7 +34,7 @@ const FAQS = [
     a: 'Hand tracking and 21-landmark skeleton visualization still run in real time, and the interface clearly informs you that gesture classification requires a trained ISL model rather than showing arbitrary predictions.',
   },
   {
-    q: 'Can I use SignBridge AI without creating an account?',
+    q: 'Can I use SIGNBRIDGE without creating an account?',
     a: 'Yes. Guest mode supports live translation, text-to-sign, voice-to-sign, dictionary browsing, learning progress, and session history stored cleanly in an isolated guest session.',
   },
 ];
@@ -126,7 +126,7 @@ export function LandingPage() {
                 </Link>
               </div>
               <p className="text-xs text-text-secondary">
-                SignBridge AI — Breaking Barriers, Connecting People.
+                SIGNBRIDGE — Breaking Barriers, Connecting People.
               </p>
             </motion.div>
 
@@ -187,7 +187,7 @@ export function LandingPage() {
             <div className="space-y-2">
               <h2 className="text-lg font-semibold text-text-primary">Our Engineering Approach</h2>
               <p className="text-sm text-text-secondary leading-relaxed">
-                SignBridge AI combines browser-side MediaPipe Hand Landmarker tracking with a modular
+                SIGNBRIDGE combines browser-side MediaPipe Hand Landmarker tracking with a modular
                 FastAPI backend, Scikit-learn static gesture classifiers, TensorFlow/Keras LSTM/GRU
                 temporal models, Web Speech synthesis/recognition, and a verified ISL dictionary.
               </p>

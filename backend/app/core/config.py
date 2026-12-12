@@ -41,10 +41,10 @@ def _resolve_path(raw: str, default: Path) -> Path:
 
 
 class Settings:
-    """Runtime settings for SignBridge AI backend."""
+    """Runtime settings for SIGNBRIDGE backend."""
 
     def __init__(self) -> None:
-        self.app_name: str = os.getenv("APP_NAME", "SignBridge AI")
+        self.app_name: str = os.getenv("APP_NAME", "SIGNBRIDGE")
         self.app_env: str = os.getenv("APP_ENV", "development")
         self.debug: bool = os.getenv("DEBUG", "true").lower() in {"1", "true", "yes"}
         self.host: str = os.getenv("HOST", "0.0.0.0")

@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    Stop SignBridge AI local development processes.
+    Stop SIGNBRIDGE local development processes.
 #>
 $RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $PidFile = Join-Path $RepoRoot ".dev-pids.json"
@@ -24,4 +24,4 @@ foreach ($port in @(8000, 5173)) {
     }
 }
 
-Write-Host "Stopped SignBridge AI backend and frontend processes." -ForegroundColor Green
+Write-Host "Stopped SIGNBRIDGE backend and frontend processes." -ForegroundColor Green

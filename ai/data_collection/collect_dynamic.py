@@ -82,7 +82,7 @@ def collect_dynamic_sequences(
                     (37, 99, 235),
                     2,
                 )
-                cv2.imshow("SignBridge AI - Dynamic Collector", frame)
+                cv2.imshow("SIGNBRIDGE - Dynamic Collector", frame)
                 key = cv2.waitKey(1) & 0xFF
                 if key in (ord("q"), 27):
                     break
@@ -112,7 +112,7 @@ def collect_dynamic_sequences(
                         (22, 163, 74),
                         2,
                     )
-                    cv2.imshow("SignBridge AI - Dynamic Collector", rec_frame)
+                    cv2.imshow("SIGNBRIDGE - Dynamic Collector", rec_frame)
                     cv2.waitKey(1)
 
                 if detected_frames < max(5, sequence_length // 4):

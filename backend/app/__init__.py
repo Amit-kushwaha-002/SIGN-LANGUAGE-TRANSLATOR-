@@ -1,1 +1,1 @@
-"""SignBridge AI Backend Application."""
+"""SIGNBRIDGE Backend Application."""

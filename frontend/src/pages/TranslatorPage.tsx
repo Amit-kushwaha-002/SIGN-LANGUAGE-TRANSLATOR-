@@ -180,7 +180,7 @@ export function TranslatorPage() {
   const handleDownloadTranscript = () => {
     if (!constructedText.trim()) return;
     const content = [
-      'SignBridge AI — Translation Transcript',
+      'SIGNBRIDGE — Translation Transcript',
       `Date: ${new Date().toISOString()}`,
       `Raw Recognized Tokens: ${JSON.stringify(rawTokens)}`,
       '',

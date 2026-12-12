@@ -362,7 +362,7 @@ def translate_text_to_sign_steps(
                         "asset_type": "none",
                         "asset_path": None,
                         "verification_status": "unavailable",
-                        "source": "SignBridge AI ISL Registry",
+                        "source": "SIGNBRIDGE ISL Registry",
                         "license": "",
                         "notes": f"No verified ISL fingerspelling asset for '{ch}' is bundled yet.",
                     }
@@ -378,7 +378,7 @@ def translate_text_to_sign_steps(
                     "asset_type": "none",
                     "asset_path": None,
                     "verification_status": "unavailable",
-                    "source": "SignBridge AI ISL Registry",
+                    "source": "SIGNBRIDGE ISL Registry",
                     "license": "",
                     "notes": f"No verified ISL sign entry or asset available for '{word_token}'.",
                 }

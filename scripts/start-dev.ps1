@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    Start SignBridge AI backend (FastAPI) and frontend (Vite) locally on Windows.
+    Start SIGNBRIDGE backend (FastAPI) and frontend (Vite) locally on Windows.
 #>
 $ErrorActionPreference = "Stop"
 $RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path

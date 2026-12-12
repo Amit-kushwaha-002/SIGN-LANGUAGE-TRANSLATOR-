@@ -154,7 +154,7 @@ def collect_from_webcam(
 
                     status = f"Label: {label} | {collected}/{num_samples} | {'REC' if recording else 'PAUSED'}"
                     cv2.putText(frame, status, (16, 36), cv2.FONT_HERSHEY_SIMPLEX, 0.75, (37, 99, 235), 2)
-                    cv2.imshow("SignBridge AI - Static Collector", frame)
+                    cv2.imshow("SIGNBRIDGE - Static Collector", frame)
 
                     if recording and hands_payload:
                         vec = extract_frame_features(hands_payload)

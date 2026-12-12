@@ -46,7 +46,7 @@ const ROUTE_TITLES: Record<string, string> = {
   '/dictionary': 'ISL Sign Dictionary',
   '/history': 'Translation History',
   '/settings': 'Settings & Accessibility',
-  '/about': 'About SignBridge AI',
+  '/about': 'About SIGNBRIDGE',
 };
 
 export function AppLayout({ children }: { children: React.ReactNode }) {
@@ -57,7 +57,7 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
   const { resolvedTheme, cycleTheme } = useThemeSettings();
   const { session, backendOnline, logout } = useAuth();
 
-  const pageTitle = ROUTE_TITLES[pathname] ?? 'SignBridge AI';
+  const pageTitle = ROUTE_TITLES[pathname] ?? 'SIGNBRIDGE';
 
   const handleLogout = async () => {
     await logout();
@@ -122,7 +122,7 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
         <div className="p-3 border-t border-border">
           {!collapsed ? (
             <div className="text-xs text-text-secondary">
-              <div className="font-medium text-text-primary">SignBridge AI</div>
+              <div className="font-medium text-text-primary">SIGNBRIDGE</div>
               <div>Real-Time ISL Translator</div>
             </div>
           ) : (
