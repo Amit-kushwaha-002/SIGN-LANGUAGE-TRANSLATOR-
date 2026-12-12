@@ -1,0 +1,19 @@
+# SignBridge AI Backend Dependencies (verified compatible with Python 3.10)
+fastapi==0.136.1
+uvicorn[standard]==0.46.0
+pydantic==2.13.3
+SQLAlchemy>=2.0.30,<2.1.0
+python-multipart==0.0.26
+argon2-cffi==25.1.0
+PyJWT==2.13.0
+websockets>=13.0
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+joblib==1.5.3
+tensorflow==2.21.0
+keras==3.12.1
+opencv-python-headless>=4.10.0
+mediapipe>=0.10.14
+pytest>=8.0.0
+httpx==0.28.1

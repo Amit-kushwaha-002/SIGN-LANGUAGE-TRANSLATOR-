@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/.venv/
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.keras_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/public/models/*.task
+frontend/public/mediapipe/wasm/
+npm-debug.log*
+
+# Environment & local DB
+.env
+.env.local
+.dev-pids.json
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Datasets & large binary artifacts (keep directory markers)
+datasets/raw/*
+!datasets/raw/.gitkeep
+datasets/processed/*
+!datasets/processed/.gitkeep
+models/*.keras
+models/*.h5
+models/*.joblib
+models/*.pkl
+models/*.task
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+logs/
+*.log
